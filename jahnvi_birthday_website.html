@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d2b">
+<title>Happy Birthday Jahnvi Sharma!</title>
+<style>
+:root{--pink:#ff8fc7;--gold:#ffd77a;--cream:#fff4fb;--night:#170d2b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#56306f 0%,#24153d 42%,#10091e 100%);overflow-x:hidden}
+button,input{font:inherit}
+.stars,.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.65;animation:twinkle 2.5s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.45)}}
+.wrap{position:relative;z-index:1;max-width:900px;margin:auto;padding:26px 18px 70px;text-align:center}
+.tag{display:inline-block;border:1px solid #ffffff40;border-radius:999px;padding:8px 15px;letter-spacing:2px;font:11px Arial,sans-serif;color:#ffe5f4;background:#ffffff0b}
+h1{font-size:clamp(40px,9vw,76px);line-height:1.02;margin:22px 0 10px;text-shadow:0 5px 30px #ff75bb70}
+h1 span{display:block;color:var(--gold);font-style:italic}
+.subtitle{color:#f5dced;font:15px/1.7 Arial,sans-serif;max-width:560px;margin:0 auto}
+.hero{padding:35px 0 10px}
+.btn{border:0;border-radius:999px;padding:13px 21px;margin:9px 5px;color:#35152f;background:linear-gradient(135deg,#ffe6a4,#ff91c8);font-weight:bold;box-shadow:0 8px 25px #ff8fc733;cursor:pointer}
+.btn.secondary{color:#fff;background:#ffffff14;border:1px solid #ffffff40;box-shadow:none}
+.section{margin:45px auto 0;padding:25px 18px;border:1px solid #ffffff20;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff05);backdrop-filter:blur(8px);box-shadow:0 18px 55px #05020b55}
+h2{font-size:clamp(26px,6vw,38px);margin:0 0 12px;color:#ffe0f1}
+.note{font:14px/1.7 Arial,sans-serif;color:#ead8e8}
+.cake-stage{height:330px;display:grid;place-items:center;perspective:900px;overflow:hidden}
+.cake{position:relative;width:220px;height:190px;transform-style:preserve-3d;animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotateY(-8deg)}}
+.plate{position:absolute;bottom:5px;left:0;width:220px;height:27px;border-radius:50%;background:linear-gradient(#fff4fb,#d7a9d1);box-shadow:0 12px 20px #090313}
+.layer{position:absolute;left:25px;width:170px;height:65px;border-radius:18px 18px 25px 25px;background:linear-gradient(90deg,#d84c93,#ffacd0 45%,#d84c93);box-shadow:inset -12px -5px 0 #a93275,0 8px 12px #09031370}
+.layer.bottom{bottom:27px;height:78px}
+.layer.top{bottom:91px;left:42px;width:136px;height:54px;background:linear-gradient(90deg,#f6a8cf,#fff0f8 48%,#e67bb3)}
+.icing{position:absolute;left:42px;bottom:125px;width:136px;height:22px;border-radius:50%;background:#fff0f8;box-shadow:0 8px 0 #f8c1dd}
+.drip{position:absolute;bottom:107px;width:17px;height:26px;background:#fff0f8;border-radius:0 0 12px 12px}
+.drip.d1{left:58px}.drip.d2{left:103px;height:18px}.drip.d3{left:148px;height:24px}
+.candle{position:absolute;bottom:144px;left:105px;width:11px;height:45px;border-radius:4px;background:repeating-linear-gradient(135deg,#fff 0 6px,#ff70b5 6px 12px);box-shadow:0 0 8px #fff7}
+.flame{position:absolute;bottom:188px;left:103px;width:15px;height:23px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 65%,#fff 0 12%,#ffe17b 35%,#ff8b32 75%);filter:drop-shadow(0 0 12px #ffb34d);transform-origin:50% 100%;animation:flicker .6s infinite alternate}
+@keyframes flicker{to{transform:rotate(7deg) scale(.85)}}
+.cake.off .flame{display:none}
+.wish{font-size:19px;line-height:1.8;color:#ffe4f3;max-width:650px;margin:18px auto}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.photo{aspect-ratio:1/1;border-radius:17px;border:1px dashed #ffffff65;background:#ffffff0c;display:grid;place-items:center;overflow:hidden;position:relative;color:#f5dced;font:12px Arial,sans-serif}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{padding:8px}
+.uploads{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}
+.uploads label{font:13px Arial,sans-serif;padding:10px 14px;border-radius:999px;background:#ffffff16;border:1px solid #ffffff35;cursor:pointer}
+input[type=file]{display:none}
+.music-row{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:15px}
+#musicName{font:12px Arial,sans-serif;color:#f2d7e9}
+footer{margin:35px 0 0;color:#cdb4d0;font:12px Arial,sans-serif}
+.burst{position:fixed;z-index:5;pointer-events:none;font-size:22px;animation:burst 2.4s ease-out forwards}
+@keyframes burst{0%{transform:translateY(0) scale(.5);opacity:1}100%{transform:translateY(-85vh) rotate(540deg) scale(1.5);opacity:0}}
+@media(max-width:560px){.wrap{padding-left:13px;padding-right:13px}.section{padding:23px 13px}.gallery{gap:7px}.cake-stage{height:290px}.cake{transform:scale(.9)}@keyframes float{50%{transform:translateY(-10px) rotateY(-8deg) scale(.9)}}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><div class="confetti" id="confetti"></div>
+<main class="wrap">
+  <header class="hero">
+    <div class="tag">A LITTLE MAGIC, JUST FOR YOU ✦</div>
+    <h1>Happy Birthday <span>Jahnvi Sharma</span></h1>
+    <p class="subtitle">Today is all about you — your smile, your dreams, and all the lovely moments still waiting to happen.</p>
+    <button class="btn" id="surpriseBtn">Open your surprise ✨</button>
+    <button class="btn secondary" id="musicBtn">♫ Play music</button>
+  </header>
+
+  <section class="section" id="cakeSection">
+    <h2>A cake made of wishes 🎂</h2>
+    <p class="note">Make a wish, then tap the cake to blow out the candle.</p>
+    <div class="cake-stage">
+      <div class="cake" id="cake" role="button" aria-label="Birthday cake, tap to blow out candle" tabindex="0">
+        <div class="flame"></div><div class="candle"></div>
+        <div class="icing"></div><div class="drip d1"></div><div class="drip d2"></div><div class="drip d3"></div>
+        <div class="layer top"></div><div class="layer bottom"></div><div class="plate"></div>
+      </div>
+    </div>
+    <p class="note" id="cakeMessage">May every candle bring a beautiful new reason to smile.</p>
+  </section>
+
+  <section class="section">
+    <h2>A little birthday note 💌</h2>
+    <p class="wish">Dear Jahnvi,<br>May your days be filled with laughter, your heart with peace, and your path with wonderful surprises. Keep shining in your own special way. You deserve a year full of happiness, beautiful memories, and dreams coming true. Happy Birthday! 💗</p>
+    <div class="tag">WITH LOTS OF GOOD WISHES</div>
+  </section>
+
+  <section class="section">
+    <h2>Our little memory wall 📸</h2>
+    <p class="note">Add your favourite photos below. They stay on this page while it is open; to publish them, add the photos to your GitHub repository and update the image paths in the HTML.</p>
+    <div class="gallery">
+      <div class="photo"><span>Photo 1</span></div><div class="photo"><span>Photo 2</span></div><div class="photo"><span>Photo 3</span></div>
+    </div>
+    <div class="uploads">
+      <label>＋ Add photos<input id="photos" type="file" accept="image/*" multiple></label>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Set the birthday mood 🎶</h2>
+    <p class="note">Choose an audio file saved on your phone. Music starts only after you tap play.</p>
+    <div class="music-row">
+      <label class="btn secondary" style="margin:0">Choose music<input id="musicFile" type="file" accept="audio/*"></label>
+      <span id="musicName">No music selected</span>
+    </div>
+    <audio id="audio" loop></audio>
+  </section>
+  <footer>Made with ✨ especially for Jahnvi Sharma</footer>
+</main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<65;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';stars.appendChild(s)}
+function burst(count=35){const symbols=['✨','💖','🎉','🌸','⭐','💕'];for(let i=0;i<count;i++){const e=document.createElement('div');e.className='burst';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'vw';e.style.top=(55+Math.random()*40)+'vh';e.style.animationDelay=Math.random()*.7+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),3200)}}
+document.getElementById('surpriseBtn').addEventListener('click',()=>{burst(55);document.getElementById('cakeSection').scrollIntoView({behavior:'smooth'});});
+const cake=document.getElementById('cake');
+function blow(){cake.classList.toggle('off');document.getElementById('cakeMessage').textContent=cake.classList.contains('off')?'Wish sent into the universe! May it come true. 💫':'The candle is glowing again — make another wish!';if(cake.classList.contains('off'))burst(24)}
+cake.addEventListener('click',blow);cake.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();blow()}});
+const audio=document.getElementById('audio'),musicBtn=document.getElementById('musicBtn');
+musicBtn.addEventListener('click',async()=>{if(!audio.src){alert('Pehle “Choose music” se apne phone ki audio file select karo.');return}if(audio.paused){try{await audio.play();musicBtn.textContent='Ⅱ Pause music'}catch(e){alert('Music play nahi ho paaya. Dusri audio file try karo.')}}else{audio.pause();musicBtn.textContent='♫ Play music'}});
+document.getElementById('musicFile').addEventListener('change',e=>{const f=e.target.files[0];if(f){audio.src=URL.createObjectURL(f);document.getElementById('musicName').textContent=f.name;musicBtn.textContent='♫ Play music'}});
+document.getElementById('photos').addEventListener('change',e=>{const files=[...e.target.files].slice(0,3);const slots=document.querySelectorAll('.photo');files.forEach((f,i)=>{const old=slots[i].querySelector('img');if(old)old.remove();const img=document.createElement('img');img.alt='Birthday memory '+(i+1);img.src=URL.createObjectURL(f);slots[i].appendChild(img)})});
+</script>
+</body>
+</html>
